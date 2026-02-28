@@ -106,7 +106,7 @@ const Navbar = () => {
                 key={item.label}
                 component={Link} to={item.path}
                 color="inherit"
-                sx={{ px: 2, height: '64px', borderRadius: 0, textTransform: 'none' }}
+                sx={{ px: 2, height: '60px', borderRadius: 0, textTransform: 'none' }}
               >
                 {item.label}
               </Button>
